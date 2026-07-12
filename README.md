@@ -57,7 +57,8 @@ The application enables users to upload technical documents, retrieve contextual
 
 ## 📷 Demo
 
-> Add screenshots of the Gradio interface here.
+<img width="1500" height="941" alt="image" src="https://github.com/user-attachments/assets/78c12bd8-1e69-4527-a91c-529840643b8f" />
+
 
 ---
 
